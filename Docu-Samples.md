@@ -7,3 +7,5 @@ Here is my documentation
 
 | col1 text | col2 text | col3 text
 -- | -- | --
+
+![Virtual Background](https://github.com/souro-108/user-assistance-sourodip/blob/main/Meeting%20background.png)

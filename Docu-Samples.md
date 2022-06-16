@@ -17,6 +17,6 @@ Here is my documentation
 
 <div align="left">
       <a href="https://www.youtube.com/watch?v=Z-vZuBX0Cmk">
-         <img src="https://img.youtube.com/vi/Z-vZuBX0Cmk/0.jpg" style="width:100%;">
+         <img src="https://github.com/souro-108/user-assistance-sourodip/blob/main/Tiktok_guide_banners_Website_desktop_1200x350px__1_.webp" style="width:100%;">
       </a>
 </div>
